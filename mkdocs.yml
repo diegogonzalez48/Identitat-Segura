@@ -1,0 +1,87 @@
+site_name: Identitat segura
+site_description: "Un sol compte per a tot, i com treure'l de veritat. Active Directory, Keycloak, Microsoft Entra ID i Google Workspace"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Identitat-Segura/
+repo_url: https://github.com/diegogonzalez48/Identitat-Segura
+repo_name: Identitat-Segura
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - Inici: index.md
+  - "1 · Entendre-ho":
+      - "L0 · Identitat i laboratori": l00-identitat.md
+  - "2 · Construir-ho":
+      - "L1 · El domini": l01-domini.md
+      - "L2 · Keycloak": l02-keycloak.md
+      - "L3 · Connectar-los": l03-connecta.md
+      - "L4 · Una sola entrada": l04-sso.md
+      - "L5 · Segon factor i passkeys": l05-mfa.md
+      - "L6 · Còpies i manteniment": l06-manteniment.md
+  - "3 · Els grans":
+      - "L7 · Microsoft Entra ID": l07-entra.md
+      - "L8 · Google Workspace": l08-google.md
+      - "L9 · Comparar i triar": l09-comparar.md
+  - "4 · Laboratoris":
+      - "Lab 1 · La baixa de la Marta": labs/lab1-baixa.md
+      - "Lab 2 · El regne heretat": labs/lab2-heretat.md
+      - "Lab 3 · Tria per a tres clients": labs/lab3-tria.md
+  - "5 · Ampliació":
+      - "A1 · FreeIPA per als Linux": ampliacio/a1-freeipa.md
+      - "A2 · Un centre amb Google i Ubuntu": ampliacio/a2-google-ubuntu.md
+      - "A3 · Ubuntu a FreeIPA": ampliacio/a3-ubuntu-freeipa.md
+  - Annexos:
+      - "A · Full de referència": annexos/xuleta.md
+      - "B · Resolució de problemes": annexos/problemes.md
+      - "C · Ús als mòduls": annexos/moduls.md
+  - Bibliografia oficial: bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true

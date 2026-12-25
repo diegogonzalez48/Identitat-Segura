@@ -6,6 +6,7 @@ AQUI=$(cd "$(dirname "$0")" && pwd)
 SSO=${SSO:-https://sso.empresa.lab:8443/realms/empresa}
 E=/etc/empresa
 [ "$(id -u)" = 0 ] || { echo "Cal ser root: sudo $0" >&2; exit 1; }
+dnf install -y -q epel-release   # mod_auth_mellon no és als repositoris d'AlmaLinux 10: el porta EPEL
 dnf install -y -q httpd mod_ssl mod_auth_openidc mod_auth_mellon openssl curl
 umask 077
 mkdir -p "$E/mellon"
@@ -25,6 +26,12 @@ if [ ! -f "$E/intranet-secrets.conf" ]; then
   rm -f "$E/intranet.secret"
 fi
 umask 022
+# L'Apache llegeix les claus del web com a root, però les de SAML i l'autoritat amb el seu usuari.
+chmod 600 "$E"/*.key "$E/intranet-secrets.conf"
+chgrp apache "$E" "$E/empresa-ca.crt"
+chgrp -R apache "$E/mellon"
+chmod 750 "$E" "$E/mellon"
+chmod 640 "$E"/mellon/* "$E/empresa-ca.crt"
 mkdir -p /srv/intranet /srv/tiquets
 install -m 644 "$AQUI/pagina-intranet.html" /srv/intranet/index.html
 install -m 644 "$AQUI/pagina-tiquets.html" /srv/tiquets/index.html
