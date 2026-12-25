@@ -19,6 +19,10 @@ A les proves vam desactivar el compte de la Marta al domini, amb dues aplicacion
 
 Els tiquets continuarien oberts fins que caduqui la seva sessió, que està configurada a una hora. Desactivar un compte **no fa fora ningú**. El [lab 1](labs/lab1-baixa.md) t'ensenya a fer-ho bé.
 
+## Primer, entendre-ho
+
+Si no ets d'informàtica, o vols les idees abans que les ordres, comença per la [**Teoria**](teoria/index.md): sis pàgines que es llegeixen soles, amb exemples de cada dia i el detall tècnic en desplegables. Unes 5 hores.
+
 ## Ruta d'aprenentatge
 
 | Bloc | Lliçó | Aprendràs a… | Temps |

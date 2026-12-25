@@ -28,6 +28,10 @@
 ## Normes i criteris
 
 - [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html): contrasenyes, segon factor i passkeys
+- [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final): confiança zero
+- [ENS, Reial decret 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191)
+- [Directiva NIS2](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) i [RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [SCIM 2.0 (RFC 7644)](https://www.rfc-editor.org/rfc/rfc7644), [TOTP (RFC 6238)](https://www.rfc-editor.org/rfc/rfc6238) i [WebAuthn](https://www.w3.org/TR/webauthn-3/)
 - [OAuth 2.0, bones pràctiques de seguretat (RFC 9700)](https://www.rfc-editor.org/rfc/rfc9700)
 - [OpenID Connect Back-Channel Logout](https://openid.net/specs/openid-connect-backchannel-1_0.html)
 

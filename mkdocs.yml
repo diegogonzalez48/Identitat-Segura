@@ -36,6 +36,14 @@ theme:
         name: Mode clar
 nav:
   - Inici: index.md
+  - Teoria:
+      - "Com llegir-la": teoria/index.md
+      - "T1 · Què és la identitat digital": teoria/t1-identitat.md
+      - "T2 · Demostrar qui ets": teoria/t2-demostrar.md
+      - "T3 · Una sola entrada": teoria/t3-una-entrada.md
+      - "T4 · Què pots fer": teoria/t4-permisos.md
+      - "T5 · La vida d'un compte": teoria/t5-cicle.md
+      - "T6 · Confiança zero, núvol i normes": teoria/t6-confianca.md
   - "1 · Entendre-ho":
       - "L0 · Identitat i laboratori": l00-identitat.md
   - "2 · Construir-ho":

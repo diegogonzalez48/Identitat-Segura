@@ -7,6 +7,7 @@ a 0374, 0378, C037, C038 i 0379).
 
 | Part | Contingut |
 | --- | --- |
+| [Teoria T1–T6](docs/teoria/index.md) | Què és, per a què serveix i què aporta, sense muntar res i per a dos nivells |
 | [L0–L6](docs/l00-identitat.md) | Domini, Keycloak, entrada única amb OIDC i SAML, segon factor, passkeys, còpies |
 | [L7–L9](docs/l07-entra.md) | Entra ID i Google (teoria), comparar i triar |
 | [Labs 1–3](docs/labs/lab1-baixa.md) | Una baixa completa, el regne heretat, tria per a tres clients |
