@@ -47,10 +47,16 @@ Compta les **sessions**: n'hi ha una a Keycloak i una altra a **cada** aplicaci�
 ## El laboratori
 
 ```text
-   dc01 · Windows Server 2025            sso01 · AlmaLinux 10             web01 · AlmaLinux 10
-   domini, DNS i certificats  ◀──LDAPS── Keycloak i PostgreSQL ◀──HTTPS── intranet (OIDC)
-   10.10.10.10                           10.10.10.30                      tiquets  (SAML)
-                                                                          10.10.10.31
+dc01 · Windows Server 2025 · 10.10.10.10
+domini, DNS i certificats
+      ▲
+      │ LDAPS
+sso01 · AlmaLinux 10 · 10.10.10.30
+Keycloak i PostgreSQL
+      ▲
+      │ HTTPS
+web01 · AlmaLinux 10 · 10.10.10.31
+intranet (OIDC) i tiquets (SAML)
 ```
 
 | Persona | Grups | Ha d'entrar a |

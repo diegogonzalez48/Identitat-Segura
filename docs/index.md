@@ -16,9 +16,8 @@ A les proves vam desactivar el compte de la Marta al domini, amb dues aplicacion
 | Abans | Sí | Dins | Dins |
 | Compte desactivat al domini | **No** | **Encara dins** | **Encara dins** |
 | Sessions tancades a Keycloak | No | Fora | **Encara dins** |
-| Quan caduca la sessió de l'aplicació (1 hora) | No | Fora | Fora |
 
-Desactivar un compte **no fa fora ningú**. El [lab 1](labs/lab1-baixa.md) t'ensenya a fer-ho bé.
+Els tiquets continuarien oberts fins que caduqui la seva sessió, que està configurada a una hora. Desactivar un compte **no fa fora ningú**. El [lab 1](labs/lab1-baixa.md) t'ensenya a fer-ho bé.
 
 ## Ruta d'aprenentatge
 
