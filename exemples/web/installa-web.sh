@@ -41,6 +41,7 @@ if command -v getenforce >/dev/null && [ "$(getenforce)" != Disabled ]; then
   setsebool -P httpd_can_network_connect on   # l'Apache ha de poder parlar amb sso01
   restorecon -R /etc/empresa /srv 2>/dev/null || true
 fi
+systemctl start httpd-init   # el certificat de mostra de mod_ssl: sense, httpd -t falla el primer cop
 httpd -t
 systemctl enable --now httpd
 systemctl restart httpd

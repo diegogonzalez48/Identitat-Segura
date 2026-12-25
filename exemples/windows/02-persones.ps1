@@ -10,7 +10,7 @@ function Add-Carpeta([string]$Nom, [string]$On) {
         New-ADOrganizationalUnit -Name $Nom -Path $On
     }
 }
-function New-Clau {
+function Get-ClauAtzar {
     # 24 caràcters a l'atzar, amb el generador criptogràfic del sistema.
     $b = [byte[]]::new(18)
     $g = [Security.Cryptography.RandomNumberGenerator]::Create()
@@ -19,7 +19,7 @@ function New-Clau {
 }
 function Add-Compte([hashtable]$Dades, [bool]$CanviaClau) {
     if (Get-ADUser -Filter "SamAccountName -eq '$($Dades.SamAccountName)'") { return }
-    $clau = New-Clau
+    $clau = Get-ClauAtzar
     $segura = [Security.SecureString]::new()
     $clau.ToCharArray() | ForEach-Object { $segura.AppendChar($_) }
     New-ADUser @Dades -AccountPassword $segura -Enabled $true -ChangePasswordAtLogon $CanviaClau

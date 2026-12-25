@@ -40,7 +40,7 @@ La propera vegada que la Marta entri, li demanarà que l'activi:
 
 ## Una passkey
 
-*sso.empresa.lab:8443/realms/empresa/account* ‣ *Seguretat del compte ‣ Identificació ‣ Clau d'accés*. La pantalla d'entrada ja l'ofereix:
+A `https://sso.empresa.lab:8443/realms/empresa/account/`, *Seguretat del compte ‣ Identificació*, a la secció sense contrasenya. La pantalla d'entrada ja l'ofereix:
 
 ![L'entrada, amb l'opció de clau de seguretat](assets/captures/entrada.png){ width="520" }
 
