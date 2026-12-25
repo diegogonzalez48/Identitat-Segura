@@ -1,0 +1,21 @@
+{
+  "realm": "heretat", "enabled": true, "displayName": "Regne heretat (mal configurat a propòsit, només per a classe)",
+  "sslRequired": "none", "registrationAllowed": true, "bruteForceProtected": false,
+  "eventsEnabled": false, "adminEventsEnabled": false,
+  "ssoSessionIdleTimeout": 604800, "ssoSessionMaxLifespan": 2592000, "accessTokenLifespan": 3600,
+  "clients": [
+    {"clientId": "botiga", "name": "Botiga", "protocol": "openid-connect", "enabled": true, "publicClient": true,
+     "standardFlowEnabled": true, "implicitFlowEnabled": true, "directAccessGrantsEnabled": true, "fullScopeAllowed": true,
+     "redirectUris": ["*"], "webOrigins": ["*"]},
+    {"clientId": "https://nomines.empresa.lab/saml", "name": "Nòmines", "protocol": "saml", "enabled": true, "fullScopeAllowed": false,
+     "redirectUris": ["https://nomines.empresa.lab/saml/acs"],
+     "attributes": {"saml.assertion.signature": "false", "saml.server.signature": "false", "saml.client.signature": "false"}}
+  ],
+  "components": {"org.keycloak.storage.UserStorageProvider": [
+    {"name": "domini-antic", "providerId": "ldap", "config": {
+      "enabled": ["false"], "vendor": ["ad"], "connectionUrl": ["ldap://dc01.empresa.lab:389"], "startTls": ["false"], "editMode": ["WRITABLE"],
+      "bindDn": ["administrator@empresa.lab"], "bindCredential": ["exemple"], "authType": ["simple"], "usersDn": ["DC=empresa,DC=lab"],
+      "usernameLDAPAttribute": ["sAMAccountName"], "rdnLDAPAttribute": ["cn"], "uuidLDAPAttribute": ["objectGUID"],
+      "userObjectClasses": ["person, organizationalPerson, user"], "importEnabled": ["true"], "pagination": ["true"], "priority": ["0"]}}
+  ]}
+}

@@ -1,0 +1,29 @@
+# /etc/systemd/system/keycloak.service
+[Unit]
+Description=Keycloak
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+User=keycloak
+Group=keycloak
+EnvironmentFile=/etc/keycloak/secrets.env
+Environment=JAVA_OPTS_KC_HEAP="-Xms256m -Xmx1024m"
+ExecStart=/opt/keycloak/bin/kc.sh --config-file=/etc/keycloak/keycloak.conf start --optimized
+Restart=on-failure
+TimeoutStartSec=180
+SuccessExitStatus=143
+
+# Bastionatge: si entren per Keycloak, que no puguin tocar res més.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+ReadWritePaths=/opt/keycloak/data
+
+[Install]
+WantedBy=multi-user.target
