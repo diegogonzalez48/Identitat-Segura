@@ -44,7 +44,7 @@ Es genera amb [Zensical](https://zensical.org/) i es publica a GitHub Pages amb 
 | --- | --- | --- |
 | Keycloak | 26.8.4, a `exemples/keycloak/installa.sh` | Quan surt la següent. **Actualització manual**: versió i empremta |
 | AlmaLinux | 10 | 2035 |
-| Zensical | 0.1.5 (beta, MIT) | — |
+| Zensical | 0.1.8 (beta, MIT) | — |
 
 - `exemples.yml`: tota la prova, quan canvien els guions i l'1 de cada mes. `auditoria.yml`: `pip-audit`, ShellCheck, PSScriptAnalyzer i enllaços. Dependabot, cada dilluns.
 
